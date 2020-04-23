@@ -1,5 +1,3 @@
-# Adding Content
-
 ## Contribution Guidelines
 
 We'll be following the [contribution guidelines](https://docs.microsoft.com/contribute/) from docs.microsoft.com, as we hope the content here ends up there. It even includes a [style and voice quick start](https://docs.microsoft.com/contribute/style-quick-start).
