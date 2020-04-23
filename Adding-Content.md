@@ -4,7 +4,6 @@ We'll be following the [contribution guidelines](https://docs.microsoft.com/cont
 
 For the full reference, read the [Microsoft Writing Style Guide](https://docs.microsoft.com/style-guide/welcome/). The style guide is the current iteration of what's been a standard in technical writing for more than 20 years: The Microsoft Manual of Style.
 
-
 ## Sign up for GitHub
 
 If you don't already have a GitHub account, you won't be able to submit any comments, issues, etc., just like most Web sites and SharePoint itself. If you have an account - you get to skip ahead!
