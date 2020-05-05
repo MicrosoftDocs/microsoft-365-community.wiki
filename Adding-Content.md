@@ -45,11 +45,25 @@ If you know how to work with GitHub, you probably don't need this section. You w
 
 ### Navigate to the Appropriate Location
 
-The repo is organized in a set of folders. The structure will undoubtedly change over time, but look for a folder which seems to correspond with the content you want to add. Just add your content to the [Community](https://github.com/MicrosoftDocs/microsoft-365-community/tree/master/Community) folder.
+The repo is organized in a set of folders. The structure will undoubtedly change over time. If you're not sure, just add your content to the [Community](https://github.com/MicrosoftDocs/microsoft-365-community/tree/master/Community) folder.
 
 ### Create the New File
 
-Near the top of the screen, you'll see a button to Create new file. When you click that button you'll get a new file, which you can give a name and then start editing.
+Near the top of the screen, you'll see a button to `Create new file`. When you click that button you'll get a new file, which you can give a name and then start editing.
+
+Ideally, you'll use the [article template](https://github.com/MicrosoftDocs/microsoft-365-community/blob/master/Community/article-template.md) as your starting point. You can simply copy the markdown in that file and use it as the basis for your article. The simplest way to do this is to:
+
+* Open the [article template](https://github.com/MicrosoftDocs/microsoft-365-community/blob/master/Community/article-template.md) page
+* Click on the little pencil at the top right of the content
+* Copy everything in the numbered lines section of the page
+* Paste that content into your new article
+
+The template contains a few main sections:
+
+1. Article metadata - This is stored as YAML, but you don't need to concern yourself with that, really. Fill in the appropriate values for title (your article title), author (your Github handle), and description (a little longer than the article title or the same as the article title)
+2. An include statement to pull in a disclaimer about community content. Please leave this as is.
+3. Example content with headers and sample text. You'll replace this with your amazing work.
+4. Principal author - This is where you can take credit for your work! Add you name and a link to your LinkedIn profile.
 
 #### Name the file
 
@@ -57,17 +71,15 @@ There is only one requirement for the filename, and this is to give it an md ext
 
 #### Edit the file
 
-You can paste in the markdown from the previous steps or type directly into the text box. Note the Preview tab, which allows you to see what the file will look like once you've saved it.
+You can paste in the markdown from the Conversion steps above or type directly into the text box. Note the Preview tab, which allows you to see what the file will look like once you've saved it.
 
 ##### Adding images
 
 To add images to your article, you'll need to add them to the repository. This is easier if you get more familiar with GitHub and do pull requests, but here is how you can do it through the UI.
 
-We store images in the images directory (folder). Each article should have its own directory underneath images named like the article's title, e.g., "known-folder-move-benefits-for-endusers". You then upload your images into that directory.
+We store images in the [media](https://github.com/MicrosoftDocs/microsoft-365-community/tree/master/Community/media) directory (folder). Each article should have its own directory underneath images named like the article's title, e.g., "known-folder-move-benefits-for-endusers". You then upload your images into that directory.
 
-The first step is to create the directory. GitHub won't store empty directories, so you need to add a new file into the directory you want to create. Navigate into the images directory, and then click the `Create new file button`. Type the name of the directory, followed by a forward slash: `/`.
-
-![Create a folder](media/repo-docs/create-new-folder.png)
+The first step is to create the directory. GitHub won't store empty directories, so you need to add a new file into the directory you want to create. Navigate into the media directory, and then click the `Create new file` button. Type the name of the directory, followed by a forward slash: `/`.
 
 This will show your name as a directory. Add a file by finishing with `index.md`. You don't need to use this file, but it'll allow you to create the directory. At the bottom of the screen, click the green `Commit new file` button.
 
@@ -77,7 +89,7 @@ If you can't figure out how to add the images to your article, add a comment to 
 
 ##### Getting credit
 
-If the content you are contributing is something you are repurposing from your blog or another location, you can add a section at the bottom of your article with information about you and the source. Here's an example:
+If the content you are contributing is something you are repurposing from your blog or another location, you can add a section at the bottom of your article with information about you and the source. If you've used the article template, you'll already have this and can just edit it to include your name and a link to your profile. Here's an example:
 
 ---
 
@@ -87,8 +99,20 @@ If the content you are contributing is something you are repurposing from your b
 
 #### Save the file
 
-When you are done editing, scroll down to the **Commit new file** section. Add a title and comments about what you are submitting. This is information which becomes part of the "pull request" - basically you're talking to the people who work on the repo. At this point, you can leave the default option to **Commit directly to the master branch.** Click the **Commit new file** button.
+When you are done editing, scroll down to the `Commit new file` section. Add a title and comments about what you are submitting. This is information which becomes part of the "pull request" - basically you're talking to the people who work on the repo. At this point, you can leave the default option to **Commit directly to the master branch.** Click the ``Commit new file`` button.
 
-On the next page, Comparing changes, click the **Create pull request** button. In the **Write** tab edit your pull request details using the template provided. In **Category**, check off whether it is a content fix, new article, or add a category of your own. Delete the unchecked rows and all instructional text below to the **Related Issues** header. Under **Related Issues** you can enter the exact issue number to link this pull request directly to that issue. Delete this section if it does not apply to your pull request. Under **What's in this Pull Request?** add the description you provided in the previous step for **Commit new file**. This text was added to the top of this **Write** tab automatically so cut and paste here instead. Read the **Guidance** notes for to ensure your pull request is pointed towards the 'master' branch then delete this text. You can select the **Preview** tab to see how your pull request will appear in email notifications to the administrators. Having a clean pull request makes it easier to approve new content and content changes. Click **Create pull request** when you have finished all edits.
+On the next page, **Comparing changes**, click the **Create pull request** button. In the **Write** tab edit your pull request details using the template provided. In **Category**, check off whether it is a content fix, new article, or add a category of your own. Delete the unchecked rows and all instructional text (after you've read it!) below to the **Related Issues** header.
 
-Your content will have to be accepted before it will be generally available. If there are any questions about what you've submitted, you'll get comments on the pull request. If you provided an email address when you signed up for your GitHub account, you'll get notifications.
+Under **Related Issues** you can enter the exact issue number to link this pull request directly to that issue. Delete this section if it does not apply to your pull request. Under **What's in this Pull Request?** add the description you provided in the previous step for **Commit new file**. This text was added to the top of this **Write** tab automatically so cut and paste here instead. Read the **Guidance** notes for to ensure your pull request is pointed towards the 'master' branch then delete this text. You can select the **Preview** tab to see how your pull request will appear in email notifications to the administrators. Having a clean pull request makes it easier to approve new content and content changes. Click **Create pull request** when you have finished all edits.
+
+#### What Happens Next?
+
+Your content will have to be accepted before it will be generally available. If there are any questions about what you've submitted, you'll get comments or questions from others on the pull request. This is usually a quick process, but we may have questions about your content, so please watch for them.
+
+If you provided an email address when you signed up for your GitHub account, you'll get notifications about any comments on your pull request.
+
+Most articles get a light editing pass before they go "live". Most of us end up with typos or grammar mistakes in what we write. Sometimes there may be more significant issues, and we will follow up with you if there are.
+
+Generally, articles go live within a week or so, sometimes more quickly. Be patient: this is all a volunteer effort. Open source FTW.
+
+At this point, you're a contributor! Thanks in advance for making your contribution. Feel freed to contribute more!
