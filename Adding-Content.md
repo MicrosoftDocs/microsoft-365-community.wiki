@@ -115,4 +115,4 @@ Most articles get a light editing pass before they go "live". Most of us end up 
 
 Generally, articles go live within a week or so, sometimes more quickly. Be patient: this is all a volunteer effort. Open source FTW.
 
-At this point, you're a contributor! Thanks in advance for making your contribution. Feel freed to contribute more!
+At this point, you're a contributor! Thanks in advance for making your contribution. Feel free to contribute more!
