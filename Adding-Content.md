@@ -34,6 +34,7 @@ If you're writing new content from scratch, you can choose whichever editor you 
 
 * [Visual Studio Code](https://code.visualstudio.com/) is a free editor from Microsoft and is used primarily for code. It also allows you to write markdown with a preview.
 * [Recommended Extension - Spell Checker - Spell Right](https://marketplace.visualstudio.com/items?itemName=ban.spellright) - Multilingual, Offline and Lightweight Spell checker for text and markdown files, to help check your files before submission
+* [Docs Authoring Pack](https://marketplace.visualstudio.com/items?itemName=docsmsft.docs-authoring-pack) - If you are using VS code, this pack of extensions helps you write content which follows the same standards the Microsoft folks who write docs follow.
 
 ---
 
