@@ -42,7 +42,7 @@ NOTE: Many of the tools mentioned above are developed by third parties, thus we 
 
 ## Add to the Repository
 
-If you know how to work with GitHub, you probably don't need this section. You will have forked the repo, edited your fork, and issued a pull request. If that sounds like Greek to you, then here's the simple route to upload a piece of content.
+If you know how to work with GitHub, you probably don't need this section. You will have forked the repo, edited your fork, and issued a pull request. If that sounds like Greek to you, then here's the simple route to upload a piece of content. You may follow the below instructions or check out our step-by-step guide with videos for [Contributing to Microsoft Community Docs](https://github.com/MicrosoftDocs/microsoft-365-community/blob/main/Sharing%20is%20Caring%20Community%20Docs.pdf)
 
 ### Navigate to the Appropriate Location
 
